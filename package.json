@@ -1,0 +1,20 @@
+{
+  "name": "testes-hibridos-fakestore",
+  "version": "1.0.0",
+  "description": "Testes híbridos de UI e API para Fake Store API com Cypress",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:ui": "cypress run --spec 'cypress/e2e/ui/**/*.cy.js'",
+    "test:api": "cypress run --spec 'cypress/e2e/api/**/*.cy.js'",
+    "test:hybrid": "cypress run --spec 'cypress/e2e/hybrid/**/*.cy.js'",
+    "test:all": "cypress run",
+    "cypress:open": "cypress open"
+  },
+  "keywords": ["cypress", "testing", "api", "ui", "hybrid"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.6.2"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Cypress: Executar Todos os Testes",
+      "type": "shell",
+      "command": "npm",
+      "args": ["test"],
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Cypress: Testes de API",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "test:api"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Cypress: Testes de UI",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "test:ui"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Cypress: Testes Híbridos",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "test:hybrid"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Cypress: Abrir Interface Interativa",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "cypress:open"],
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}
