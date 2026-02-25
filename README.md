@@ -25,7 +25,7 @@ cy.get('input[type="email"]').type('teste@test.com')
 cy.url().should('not.include', '/login')
 ```
 
-## 📋 Estrutura do Projeto
+## 📋 Estrutura do Projeto 
 
 ```
 testes-hibridos-FakeStore-API/
